@@ -1,0 +1,36 @@
+{
+  "reference": "GRCh38",
+  "input": "student_12.vcf",
+  "date": "2026-11-01",
+  "VEP": {
+    "endpoint": "https://rest.ensembl.org/vep/homo_sapiens/region",
+    "options": {
+      "mane": 1,
+      "canonical": 1,
+      "hgvs": 1,
+      "variant_class": 1
+    },
+    "input_batch_size": 20,
+    "raw": "vep_raw.json",
+    "transcript_export": "vep_transcripts.tsv",
+    "selection_rule": "most severe Sequence Ontology term across all transcripts; ties: MANE Select, canonical protein coding, transcript ID"
+  },
+  "ClinVar": {
+    "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+    "search": "esearch db=clinvar term=rsID[variant id]",
+    "details": "esummary retmode=json",
+    "match": "canonical_spdi GRCh38 position-1:REF:ALT",
+    "raw": "clinvar_raw.json",
+    "export": "clinvar_export.tsv",
+    "no_record": "no exact allele match among returned variation summaries"
+  },
+  "gnomAD": {
+    "endpoint": "https://gnomad.broadinstitute.org/api",
+    "dataset": "gnomad_r4",
+    "variant_id": "CHROM-POS-REF-ALT on GRCh38",
+    "frequency": "separate exome and genome AF; no combined AF assumed",
+    "raw": "gnomad_raw.json",
+    "export": "gnomad_export.tsv",
+    "no_record": "Variant not found response"
+  }
+}

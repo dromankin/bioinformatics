@@ -1,0 +1,51 @@
+variant_id_GRCh38	input_id	record	VCV	classification	review_status	condition
+21-25603910-C-T	rs7278168	no				
+21-25607440-C-T	rs61735760	no				
+21-37065706-T-C	rs16994704	yes	VCV000789860.12	Benign	criteria provided, multiple submitters, no conflicts	not provided
+21-37072563-T-C	rs2507733	no				
+21-37072581-G-A	rs73200245	yes	VCV001670166.11	Benign	criteria provided, multiple submitters, no conflicts	not provided
+21-38819507-T-G	rs457705	no				
+21-38819624-C-T	rs113417859	no				
+21-43094699-G-A	rs61737061	no				
+21-43969150-C-G	rs79309256	no				
+21-43969159-C-T	rs75532875	no				
+22-17181903-A-G	rs7289170	yes	VCV000402527.23	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	Deficiency of adenosine deaminase 2; not provided; not specified
+22-19353405-G-A	rs34000365	yes	VCV000714835.7	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-19383643-G-A	rs61735928	no				
+22-19973143-G-A	rs115736959	yes	VCV000789863.3	Benign	criteria provided, single submitter	not provided
+22-19979039-C-T	rs76496156	yes	VCV000712281.4	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-19979765-G-A	rs114131171	no				
+22-19980020-G-A	rs1058399	yes	VCV001290187.3	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-19980044-G-A	rs61736862	yes	VCV000769145.6	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-19981448-G-A	rs2073748	yes	VCV001288334.2	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-19981552-A-G	rs2073747	no				
+22-21974379-G-A	rs114880937	no				
+22-24184189-C-G	rs115180746	no				
+22-24186073-A-G	rs8141797	yes	VCV001255298.3	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-24186268-C-T	rs115684319	yes	VCV000769156.4	Benign	criteria provided, multiple submitters, no conflicts	not provided
+22-30427209-T-C	rs5753130	no				
+22-30462162-A-C	rs115111929	no				
+22-30466386-G-A	rs116469787	no				
+22-30468623-A-G	rs4820853	no				
+22-30555239-C-T	rs112976399	no				
+22-30556036-G-A	rs116808844	no				
+22-31091696-C-T	rs11913728	no				
+22-31091807-G-A	rs114015937	no				
+22-33277184-C-T	rs73399520	yes	VCV000095170.26	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	Muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A6; Muscular dystrophy-dystroglycanopathy type B6; not provided; not specified
+22-33626300-G-A	rs86487	yes	VCV000095175.34	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	Muscular dystrophy-dystroglycanopathy (congenital with brain and eye anomalies), type A6; Muscular dystrophy-dystroglycanopathy type B6; not provided; not specified
+22-38699942-A-G	rs114180421	no				
+22-38699982-A-G	rs2072800	no				
+22-39225792-G-T	rs35978693	yes	VCV000777710.12	Benign	criteria provided, multiple submitters, no conflicts	not provided; not specified
+22-39231816-T-C	rs17565	yes	VCV000725856.33	Benign/Likely benign	criteria provided, multiple submitters, no conflicts	PDGFB-related disorder; not provided
+22-39744158-G-A	rs112945971	no				
+22-39744186-T-C	rs114600441	no				
+22-39765567-C-G	rs111738363	no				
+22-39821109-A-G	rs115492335	no				
+22-39835855-A-G	rs116765273	no				
+22-39861847-C-T	rs114714334	no				
+22-39887557-A-G	rs8139570	no				
+22-40019964-G-T	rs12330063	no				
+22-40021776-C-T	rs5995793	no				
+22-40021790-C-T	rs115818503	no				
+22-40021816-A-G	rs5995794	no				
+22-44916364-G-A	rs6519902	no				
